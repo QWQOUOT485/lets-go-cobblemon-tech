@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblemon_riding_summary_fix",
+  "version": "1.0.0",
+  "name": "方可夢騎乘資料崩潰修復",
+  "description": "Normalizes empty RidingProperties.behaviours maps ({}) to null to prevent Cobblemon 1.8.4 Summary StatWidget and Pokedex StatsWidget crashes on forms such as Greninja (Bond/Ash/Mega) and Floette (Ange).",
+  "authors": ["lets-go-cobblemon-tech"],
+  "environment": "*",
+  "mixins": [
+    "cobblemon-riding-summary-fix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1"
+  },
+  "suggests": {
+    "cobblemon": ">=1.8.0"
+  }
+}

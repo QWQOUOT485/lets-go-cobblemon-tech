@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_21",
+  "package": "com.cobblemonridingfix.mixin",
+  "plugin": "com.cobblemonridingfix.RidingSummaryFixMixinPlugin",
+  "mixins": [
+    "RidingPropertiesMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -50,3 +50,10 @@
 !/MegaLimitMod/build.ps1
 !/MegaLimitMod/src/
 !/MegaLimitMod/stubs/
+
+!/RidingSummaryFixMod/
+/RidingSummaryFixMod/*
+!/RidingSummaryFixMod/README.md
+!/RidingSummaryFixMod/build.ps1
+!/RidingSummaryFixMod/src/
+!/RidingSummaryFixMod/stubs/
