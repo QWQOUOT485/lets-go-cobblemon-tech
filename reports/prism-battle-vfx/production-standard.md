@@ -99,6 +99,7 @@
 - [ ] **雨傘 2.0.1 並存驗證**：與 `jo包专属-cobblemon战斗特效-2.0.1.jar` 同時載入實測，確認零雙重播放、`VfxPriority` 生效、規則 3-A 物種變體保留、`iris*` 未被誤壓；**本模組與對戰期間 0 新增 Error**（排除 Cobblemon 1.8.4 基線既有的 7 條 `No data fixer registered` 啟動訊息：`pokemon`、`empty_pokeball`、`boat`、`chest_boat`、`poke_bobber`、`generic_bedrock`、`npc`；嚴禁修改 Cobblemon 本體或刻意屏蔽日誌）。
 - [ ] **驗證範圍誠實標註**：離線幾何、指定播放、單機隔離對戰、整包、多人與光影分開記錄。
 - [ ] **備份、封裝與同步**：先備份舊 JAR 至 `CustomVfxMod/backups/` → 建置並執行自測 → 輸出 `05_成品區/cobblemon-evolution-vfx.jar` → 核對檔案大小、SHA-256 與 `05_成品區/成品清單.json` → 同步 Basic Memory `main/Cobblemon`。單招規格書與實拍影片留本機，不提交至 GitHub。
+- [ ] **清理暫存防爆碟**：每次合成並確認最終 `.mp4`、分鏡圖與驗收報告後，必須立即刪除該批 `runs/` 隔離遊戲實例與逐幀原始圖片（`.jpg`／`.png`／`.wav`），避免重複留存 `yusan-2.0.1.jar`、Cobblemon 與數萬張截圖占滿硬碟；保留外層成品、報告、最終影片與共用編譯依賴。
 
 ## 8. 版本演進與歷史報告索引
 
